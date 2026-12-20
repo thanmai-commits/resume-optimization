@@ -1,0 +1,143 @@
+{
+  "company": "Heron Power",
+  "role": "Software Engineering Intern",
+  "contact": {
+    "name": "Thanmai Gudelli",
+    "phone": "+1 (551) 376-8986",
+    "email": "thanmaigudelli220602@gmail.com",
+    "linkedin_text": "LinkedIn",
+    "linkedin_url": "https://www.linkedin.com/in/thanmai-gudelli-a041a7347/",
+    "github_text": "GitHub",
+    "github_url": "https://github.com/thanmai-commits"
+  },
+  "keywords": [
+    "Python",
+    "Java",
+    "Spring Boot",
+    "REST APIs",
+    "Kafka",
+    "Distributed Systems",
+    "Event-Driven Services",
+    "AWS",
+    "CloudWatch",
+    "Docker",
+    "Kubernetes",
+    "CI/CD",
+    "Monitoring",
+    "Diagnostics",
+    "Data Validation"
+  ],
+  "resume": {
+    "summary": "M.S. Computer Science candidate at Stevens Institute of Technology with nearly two years of experience in AWS cloud operations, Python automation, and Java/Spring Boot backend development. Proven record sustaining 99.7% production uptime and saving 250+ engineer-hours annually through automated health monitoring, data validation, and CloudWatch observability. Seeking a Software Engineering Intern role building scalable APIs, event-driven pipelines, and diagnostic systems for Heron Power's Connected Systems platform.",
+    "education": [
+      {
+        "degree": "M.S. in Computer Science",
+        "school": "Stevens Institute of Technology",
+        "location": "Hoboken, NJ",
+        "dates": "Sep 2025 - May 2027",
+        "details": [
+          "GPA: 3.89/4.00",
+          "Coursework: Distributed Systems and Cloud Computing, Enterprise Software Architecture and Design, Operating Systems, TCP/IP Networking"
+        ]
+      },
+      {
+        "degree": "B.E. in Computer Engineering",
+        "school": "Savitribai Phule Pune University",
+        "location": "Pune, India",
+        "dates": "2023",
+        "details": [
+          "CGPA: 8.33/10.00",
+          "Coursework: Java Programming, Database Management, Advanced Algorithms"
+        ]
+      }
+    ],
+    "skills": [
+      {
+        "label": "Languages",
+        "items": "Python, Java, SQL, JavaScript, Bash/Shell"
+      },
+      {
+        "label": "Backend & Event-Driven",
+        "items": "Spring Boot, RESTful APIs, FastAPI, Django, Microservices, Kafka, React.js, Maven"
+      },
+      {
+        "label": "Data & Databases",
+        "items": "PostgreSQL, MySQL, Pandas, NumPy"
+      },
+      {
+        "label": "Cloud & Infrastructure",
+        "items": "AWS (EC2, S3, Lambda, CloudWatch, IAM), Linux, Docker, Kubernetes, Terraform"
+      },
+      {
+        "label": "CI/CD & Operations",
+        "items": "Jenkins, GitHub Actions, Git/GitHub, CI/CD, ServiceNow, Incident Troubleshooting, RCA, Data Validation"
+      }
+    ],
+    "experience": [
+      {
+        "title": "Programmer Analyst",
+        "company": "Cognizant Technology Solutions",
+        "location": "Pune, India",
+        "dates": "Oct 2023 - Aug 2025",
+        "bullets": [
+          "Reduced manual operational effort by 250+ engineer-hours annually by building Python and boto3 automation scripts with Pandas and NumPy for AWS health checks, backup validation, and data-validation workflows.",
+          "Sustained 99.7% production uptime for a pharmacy client by operating AWS EC2, S3, Lambda, CloudWatch, and IAM services and resolving infrastructure incidents through monitoring, troubleshooting, and root-cause analysis.",
+          "Supported CI/CD release consistency across environments using Jenkins, GitHub Actions, Git, and Linux while managing ServiceNow escalations and authoring reusable troubleshooting documentation."
+        ]
+      },
+      {
+        "title": "Full-Stack Developer Intern",
+        "company": "Oasis Infobyte",
+        "location": "Remote",
+        "dates": "Jun 2022 - Dec 2022",
+        "bullets": [
+          "Built a full-stack e-commerce application using Java, Spring Boot, REST APIs, React.js, and MySQL across frontend, backend, database, testing, and deployment workflows.",
+          "Validated application behavior and MySQL database interactions while resolving integration issues and maintaining version control with Git."
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "name": "Microservice-Based Real-Time Job Alert System",
+        "tech": "Java, Spring Boot, Kafka",
+        "dates": "",
+        "bullets": [
+          "Architected 5+ decoupled event-driven microservices using Java, Spring Boot, and Kafka routing logic, achieving sub-200ms average message latency across 3 consumers."
+        ]
+      },
+      {
+        "name": "DevOps Health Monitor & Automation Framework",
+        "tech": "Python, boto3, AWS, Docker, Kubernetes",
+        "dates": "",
+        "bullets": [
+          "Automated infrastructure health monitoring across 15+ AWS resources and 3 Docker services deployed on Kubernetes, cutting incident detection time by approximately 40%."
+        ]
+      },
+      {
+        "name": "Python Backup Validation Framework",
+        "tech": "Python, Pandas, AWS",
+        "dates": "",
+        "bullets": [
+          "Built an automated validation framework checking 100+ AWS backup configurations against 12 policy rules with Python and Pandas, cutting review time from hours to under 5 minutes."
+        ]
+      }
+    ],
+    "additional": [
+      "F-1 student with CPT/OPT eligibility (authorized through university/DSO)"
+    ]
+  },
+  "cover_letter": {
+    "date": "December 14, 2026",
+    "recipient": {
+      "title": "Hiring Team",
+      "organization": "Heron Power"
+    },
+    "salutation": "Dear Hiring Manager,",
+    "paragraphs": [
+      "I am applying for the Software Engineering Intern position on the Connected Systems team at Heron Power. As an M.S. in Computer Science student at Stevens Institute of Technology with nearly two years of professional AWS cloud operations and Python automation experience, I bring practical strength in backend services, event-driven messaging, observability, and diagnostic tooling for reliable distributed platforms.",
+      "Most recently, as a Programmer Analyst at Cognizant Technology Solutions supporting production cloud operations for a pharmacy client, I worked daily across AWS EC2, S3, Lambda, CloudWatch, and IAM to help sustain 99.7% platform uptime. By developing Python, boto3, Pandas, and NumPy automation for infrastructure health checks, backup checks, and data validation, I eliminated more than 250 engineer-hours of manual operational work per year. I also partnered across Agile sprints to support Jenkins and GitHub Actions CI/CD workflows, investigate ServiceNow incidents through root-cause analysis, and document repeatable remediation steps. Previously, during my Full-Stack Developer Internship at Oasis Infobyte, I implemented Java and Spring Boot REST APIs backed by MySQL alongside a React.js interface, resolving cross-layer integration issues across the development and testing lifecycle.",
+      "My project and graduate coursework directly reinforce Heron Power's focus on fleet monitoring, fault diagnostics, configuration integrity, and scalable data pipelines. In my Microservice-Based Real-Time Job Alert System, I designed 5+ decoupled Java and Spring Boot services communicating over Kafka with sub-200 ms average message latency across 3 consumers. In parallel, my DevOps Health Monitor & Automation Framework automated checks across 15+ AWS resources and 3 containerized Docker services on Kubernetes, while my Python Backup Validation Framework verified 100+ AWS configurations against 12 policy rules in under five minutes. Together with graduate study in Distributed Systems and Cloud Computing, this background gives me a strong foundation for quickly ramping up on Heron Power's telemetry pipelines, Cabinet Gateway integration, and firmware management workflows.",
+      "I am an F-1 student eligible to pursue CPT authorization through Stevens for this internship, and I would welcome the opportunity to contribute my backend, cloud observability, and automation skills to Heron Power's Connected Systems software. Thank you for your time and consideration."
+    ]
+  }
+}

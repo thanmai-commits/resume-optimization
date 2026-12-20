@@ -1,0 +1,15 @@
+# Python virtual environment & caches
+.venv/
+__pycache__/
+*.py[cod]
+
+# macOS metadata
+.DS_Store
+
+# Temporary generator inputs & scratch outputs
+03_APPLICATIONS/.tmp/
+03_APPLICATIONS/test_resume.docx
+03_APPLICATIONS/antigravity_test.txt
+
+# Older duplicate setup snapshot (optional - remove line if you want it tracked)
+Resume_Optimization_Setup_Files/
